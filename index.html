@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#11100e">
+  <title>SANU SWEETS HOUSE | Every Bite, A Little Happiness</title>
+  <meta name="description" content="Discover handmade Sri Lankan sweets and delicious treats from SANU SWEETS HOUSE. Order easily through WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">Handmade happiness, delivered with love · WhatsApp orders available</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="SANU SWEETS HOUSE home">
+      <img src="sanu-logo.jpeg" alt="SANU SWEETS HOUSE Logo" class="brand-logo">
+      <span><strong>SANU</strong><small>SWEETS HOUSE</small></span>
+    </a>
+    <nav>
+      <a href="#home">Home</a><a href="#shop">Shop</a><a href="#about">Our Story</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="cart-button" id="openCart" aria-label="Open shopping cart">Bag <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">A LITTLE JOY IN EVERY BITE</p>
+        <h1>Sweet moments.<br><em>Beautifully made.</em></h1>
+        <p class="hero-text">Discover a delightful collection of homemade Sri Lankan sweets and treats, prepared to make every occasion a little more special.</p>
+        <a class="button button-gold" href="#shop">Explore our sweets <span>→</span></a>
+        <p class="hero-note">Every Bite, A Little Happiness.</p>
+      </div>
+      <div class="hero-art" aria-label="Decorative golden sweets illustration">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div><div class="orb orb-three"></div>
+        <div class="hero-seal"><span>MADE WITH</span><strong>♡</strong><span>HAPPINESS</span></div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div><span>✦</span><strong>Homemade treats</strong><small>Made with care</small></div>
+      <div><span>✧</span><strong>Special gift packs</strong><small>For every occasion</small></div>
+      <div><span>♡</span><strong>Easy ordering</strong><small>Order through WhatsApp</small></div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE SWEET COLLECTION</p><h2>Find your favourite.</h2></div>
+        <p>Choose your treats, add them to your bag<br>and send your order through WhatsApp.</p>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="all">All treats</button>
+        <button class="filter" data-filter="traditional">Traditional sweets</button>
+        <button class="filter" data-filter="treats">Treats & snacks</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="gift-banner">
+      <div><p class="eyebrow">MADE FOR SHARING</p><h2>A sweet gift says it all.</h2><p>Special gift packages and bulk orders are available. Get in touch and let's make something lovely.</p></div>
+      <a class="button button-outline" href="#contact">Enquire now →</a>
+    </section>
+
+    <section class="about-section" id="about">
+      <p class="eyebrow">OUR LITTLE SWEET CORNER</p>
+      <h2>Every bite,<br><em>a little happiness.</em></h2>
+      <p>At SANU SWEETS HOUSE, we believe the best moments are made sweeter when shared. Explore our collection of homemade favourites, thoughtful gift packs and treats for every occasion.</p>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div><p class="eyebrow">LET'S TALK SWEETS</p><h2>Have a sweet idea?</h2><p>For orders, gift packages and bulk enquiries, message us on WhatsApp.</p></div>
+      <a class="button button-gold" id="contactWhatsApp" href="#" target="_blank" rel="noopener">Chat on WhatsApp ↗</a>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home"><img src="sanu-logo.jpeg" alt="SANU SWEETS HOUSE Logo" class="brand-logo"><span><strong>SANU</strong><small>SWEETS HOUSE</small></span></a><p>Every Bite, A Little Happiness.</p><small>© <span id="year"></span> SANU SWEETS HOUSE. All rights reserved.</small></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your bag</h2></div><button class="close-button" id="closeCart" aria-label="Close cart">×</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty-cart">Your bag is waiting for something sweet.</p></div>
+    <div class="cart-bottom">
+      <div class="total-row"><span>Subtotal</span><strong id="cartTotal">Rs. 0</strong></div>
+      <p class="checkout-note">Delivery charges, if applicable, will be confirmed on WhatsApp.</p>
+      <button class="button button-gold full-button" id="checkoutButton">Continue to order →</button>
+    </div>
+  </aside>
+
+  <div class="modal-wrap" id="checkoutModal" aria-hidden="true">
+    <div class="checkout-modal">
+      <button class="close-button modal-close" id="closeCheckout" aria-label="Close checkout">×</button>
+      <p class="eyebrow">ALMOST THERE</p><h2>Order details</h2>
+      <form id="orderForm">
+        <label>Your name<input id="customerName" required placeholder="Enter your name"></label>
+        <label>Phone number<input id="customerPhone" required inputmode="tel" placeholder="07X XXX XXXX"></label>
+        <label>Delivery address<textarea id="customerAddress" required rows="2" placeholder="Your delivery address"></textarea></label>
+        <label>Payment method<select id="paymentMethod" required><option value="Bank Transfer">Bank Transfer</option><option value="Cash on Delivery">Cash on Delivery (COD)</option></select></label>
+        <div class="bank-details" id="bankDetails" hidden>
+          <p class="bank-title">BANK TRANSFER DETAILS</p>
+          <div class="bank-row"><span>Bank</span><strong>National Savings Bank (NSB)</strong></div>
+          <div class="bank-row"><span>Account name</span><strong>P.L.A. Banduweera</strong></div>
+          <div class="bank-row"><span>Account number</span><strong id="accountNumber">300045644891</strong></div>
+          <div class="bank-row"><span>Branch</span><strong>Ambalangoda</strong></div>
+          <button class="copy-account" type="button" id="copyAccount">Copy account number</button>
+          <p class="bank-warning">Please check the account name and number before making the transfer. Your order is confirmed only after we verify the payment.</p>
+          <p class="slip-instruction">After transferring, send your payment slip in the WhatsApp chat. The website cannot attach the slip automatically; use WhatsApp's attachment button to add the image or PDF.</p>
+        </div>
+        <p class="payment-hint" id="paymentHint">Select a payment method to see the instructions.</p>
+        <button class="button button-gold full-button" type="submit">Send order via WhatsApp ↗</button>
+      </form>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
