@@ -3,27 +3,47 @@
 const WHATSAPP_NUMBER = "94724789701";
 
 const products = [
-  {id:1,name:"Kaju Toffee",price:750,category:"traditional",description:"A rich, nutty homemade favourite."},
-  {id:2,name:"Pol Toffee",price:750,category:"traditional",description:"A traditional coconut sweet treat."},
+  {id:1,name:"Kaju Toffee",price:750,category:"traditional",description:"A rich, nutty homemade favourite.",image:"kaju-toffee.jpg.jpeg"},
+
+  {id:2,name:"Pol Toffee",price:750,category:"traditional",description:"A traditional coconut sweet treat.",image:"pol-toffee.jpg.jpeg"},
+
   {id:3,name:"Sawbar",price:700,category:"traditional",description:"A delicious Sri Lankan sweet."},
+
   {id:4,name:"Thala Bola",price:750,category:"traditional",description:"A classic treat for sweet moments."},
-  {id:5,name:"Koil Murukku",price:800,category:"treats",description:"A crunchy traditional snack."},
-  {id:6,name:"Kiri Aluwa",price:1000,category:"traditional",description:"A soft and delicious milk sweet."},
-  {id:7,name:"Kiri Aluwa (Added Colours)",price:1000,category:"traditional",description:"Colourful milk aluwa for celebrations."},
-  {id:8,name:"Gnanakatha",price:700,category:"treats",description:"A sweet teatime favourite."},
-  {id:9,name:"Kiri Toffee",price:750,category:"traditional",description:"Creamy homemade milk toffee."},
-  {id:10,name:"Dates Toffee",price:1000,category:"traditional",description:"A lovely date-filled sweet treat."},
-  {id:11,name:"Milk Fondant Bottle",price:1200,category:"treats",description:"A bottle of sweet milk fondant."},
+
+  {id:5,name:"Koil Murukku",price:800,category:"treats",description:"A crunchy traditional snack.",image:"koil-murukku-bottle.jpeg"},
+
+  {id:6,name:"Kiri Aluwa",price:1000,category:"traditional",description:"A soft and delicious milk sweet.",image:"kiri-aluwa.jpg.jpeg"},
+
+  {id:7,name:"Kiri Aluwa (Added Colours)",price:1000,category:"traditional",description:"Colourful milk aluwa for celebrations.",image:"kiri-aluwa-colours.jpg.jpeg"},
+
+  {id:8,name:"Gnanakatha",price:700,category:"treats",description:"A sweet teatime favourite.",image:"gnanakatha-bottle.jpeg"},
+
+  {id:9,name:"Kiri Toffee",price:750,category:"traditional",description:"Creamy homemade milk toffee.",image:"milk-toffee-bottle.jpeg"},
+
+  {id:10,name:"Dates Toffee",price:1000,category:"traditional",description:"A lovely date-filled sweet treat.",image:"dates-toffee-bottle.jpeg"},
+
+  {id:11,name:"Milk Fondant Bottle",price:1200,category:"treats",description:"A bottle of sweet milk fondant.",image:"milk-fondant-tub.jpeg"},
+
   {id:12,name:"Thala Karali",price:1000,category:"traditional",description:"A traditional crunchy sweet."},
-  {id:13,name:"Mihiri Jujubus",price:750,category:"treats",description:"A colourful, chewy favourite."},
-  {id:14,name:"Jumbo Marshmallow",price:1000,category:"treats",description:"Soft, fluffy marshmallow treats."},
-  {id:15,name:"Lollipops",price:1000,category:"treats",description:"A fun little burst of sweetness."},
+
+  {id:13,name:"Mihiri Jujubus",price:750,category:"treats",description:"A colourful, chewy favourite.",image:"mihiri-jujubus-bottle.jpeg"},
+
+  {id:14,name:"Jumbo Marshmallow",price:1000,category:"treats",description:"Soft, fluffy marshmallow treats.",image:"marshmallow-bottle.jpeg"},
+
+  {id:15,name:"Lollipops",price:1000,category:"treats",description:"A fun little burst of sweetness.",image:"lollipops-bottle.jpeg"},
+
   {id:16,name:"Viskiringha (1 packet)",price:130,category:"treats",description:"One packet."},
+
   {id:17,name:"Hacks Original Packet",price:750,category:"treats",description:"Original packet."},
+
   {id:18,name:"Mixture Bites (1kg)",price:1500,category:"treats",description:"One kilogram pack."},
+
   {id:19,name:"Milk Jaggery (1 packet)",price:125,category:"traditional",description:"One packet."},
+
   {id:20,name:"Thala Karali (1 packet)",price:200,category:"traditional",description:"One packet."}
 ];
+
 const cart = {};
 const money = n => "Rs. " + n.toLocaleString("en-LK");
 const grid = document.getElementById("productGrid");
