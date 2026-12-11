@@ -48,15 +48,30 @@ const cart = {};
 const money = n => "Rs. " + n.toLocaleString("en-LK");
 const grid = document.getElementById("productGrid");
 
-function renderProducts(filter="all"){
-  grid.innerHTML = products.filter(p=>filter==="all"||p.category===filter).map(p=>`
-    <article class="product-card">
-      <div class="product-visual" role="img" aria-label="${p.name} product photo placeholder"></div>
-      <div class="product-info"><h3>${p.name}</h3><p>${p.description}</p>
-        <div class="product-bottom"><span class="price">${money(p.price)}</span><button class="add-button" data-add="${p.id}">ADD +</button></div>
-      </div>
-    </article>`).join("");
+function renderProducts(filter = "all") {
+  grid.innerHTML = products
+    .filter(p => filter === "all" || p.category === filter)
+    .map(p => `
+      <article class="product-card">
+        <div class="product-visual">
+          ${p.image
+            ? `<img src="${p.image}" alt="${p.name}" loading="lazy">`
+            : `<div class="no-image">Photo coming soon</div>`
+          }
+        </div>
+
+        <div class="product-info">
+          <h3>${p.name}</h3>
+          <p>${p.description}</p>
+          <div class="product-bottom">
+            <span class="price">${money(p.price)}</span>
+            <button class="add-button" data-add="${p.id}">ADD +</button>
+          </div>
+        </div>
+      </article>
+    `).join("");
 }
+
 function renderCart(){
   const entries=Object.values(cart);
   document.getElementById("cartCount").textContent=entries.reduce((s,x)=>s+x.qty,0);
