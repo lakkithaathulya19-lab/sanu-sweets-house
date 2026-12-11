@@ -9,7 +9,7 @@ const products = [
 
   {id:3,name:"Sawbar",price:700,category:"traditional",description:"A delicious Sri Lankan sweet."},
 
-  {id:4,name:"Thala Bola",price:750,category:"traditional",description:"A classic treat for sweet moments."},
+  {id:4,name:"Thala Bola",price:750,category:"traditional",description:"A classic treat for sweet moments.",image:"thala-bola.jpg.jpeg"},
 
   {id:5,name:"Koil Murukku",price:800,category:"treats",description:"A crunchy traditional snack.",image:"koil-murukku-bottle.jpeg"},
 
